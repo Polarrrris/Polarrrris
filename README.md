@@ -1,6 +1,6 @@
 <div align="center">
 
-# Polais Liu
+# Polaris Liu
 
 ### 憑誰話盡興亡事,一衲閑雲兩袖風。
 
