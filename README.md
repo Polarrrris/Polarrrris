@@ -6,6 +6,8 @@
 <br>
 把舊遊戲原生移植到掌機與 Linux:反編譯、重編譯、Vulkan 渲染。
 
+<sub><i>憑誰話盡興亡事,一衲閑雲兩袖風。</i></sub>
+
 <img src="https://img.shields.io/badge/Vulkan-cba6f7?style=for-the-badge&logo=vulkan&logoColor=11111b" />
 <img src="https://img.shields.io/badge/C%2B%2B-89b4fa?style=for-the-badge&logo=cplusplus&logoColor=11111b" />
 <img src="https://img.shields.io/badge/Rust-fab387?style=for-the-badge&logo=rust&logoColor=11111b" />
