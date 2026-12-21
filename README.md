@@ -2,7 +2,7 @@
 
 # Polaris Liu
 
-### 憑誰話盡興亡事,一衲閑雲兩袖風。
+### 憑誰話盡興亡事 一衲閑雲兩袖風
 
 <img src="https://img.shields.io/badge/Vulkan-cba6f7?style=for-the-badge&logo=vulkan&logoColor=11111b" />
 <img src="https://img.shields.io/badge/C%2B%2B-89b4fa?style=for-the-badge&logo=cplusplus&logoColor=11111b" />
