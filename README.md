@@ -2,11 +2,7 @@
 
 # Polais Liu
 
-**Making old games run on new hardware — natively, with Vulkan.**
-<br>
-把舊遊戲原生移植到掌機與 Linux:反編譯、重編譯、Vulkan 渲染。
-
-<sub><i>憑誰話盡興亡事,一衲閑雲兩袖風。</i></sub>
+### 憑誰話盡興亡事,一衲閑雲兩袖風。
 
 <img src="https://img.shields.io/badge/Vulkan-cba6f7?style=for-the-badge&logo=vulkan&logoColor=11111b" />
 <img src="https://img.shields.io/badge/C%2B%2B-89b4fa?style=for-the-badge&logo=cplusplus&logoColor=11111b" />
@@ -19,6 +15,9 @@
 ---
 
 ## 🎮 What I work on
+
+**Making old games run on new hardware — natively, with Vulkan.**
+把舊遊戲原生移植到掌機與 Linux:反編譯、重編譯、Vulkan 渲染。
 
 I port and optimise classic games for **ARM handhelds with Mali GPUs** (R36S, RG DS Plus), plus Steam Deck and desktop Linux — reverse-engineered source, static recompilation, and a Vulkan backend where OpenGL ES is too slow.
 
