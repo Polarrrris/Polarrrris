@@ -20,7 +20,7 @@
 
 ## 🎮 What I work on
 
-I port and optimise classic games for **ARM handhelds with Mali GPUs** (R36S, RG DS Plus, Retroid Pocket) and desktop Linux — reverse-engineered source, static recompilation, and a Vulkan backend where OpenGL ES is too slow.
+I port and optimise classic games for **ARM handhelds with Mali GPUs** (R36S, RG DS Plus), plus Steam Deck and desktop Linux — reverse-engineered source, static recompilation, and a Vulkan backend where OpenGL ES is too slow.
 
 > Typical result: GTA III on an R36S went from **~23 fps (GLES)** to a **locked 60 fps (Vulkan)**.
 
@@ -45,7 +45,7 @@ I port and optimise classic games for **ARM handhelds with Mali GPUs** (R36S, RG
 ```text
 Languages   C · C++ · Rust · Shell · TypeScript · Dart
 Graphics    Vulkan · OpenGL ES · SDL2/SDL3 · KMSDRM · Mali (Panfrost / Arm blob)
-Targets     R36S · RG DS Plus · Retroid Pocket 6 · ArkOS · PortMaster · Linux desktop
+Targets     R36S · RG DS Plus · Steam Deck · ArkOS · PortMaster · Linux desktop
 Homelab     Proxmox · LXC · Tailscale · sing-box · Navidrome
 ```
 
