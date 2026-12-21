@@ -16,7 +16,7 @@
 
 ## 🎮 What I work on
 
-**Making old games run on new hardware — natively, with Vulkan.**
+**Making old games run on new hardware — natively, with Vulkan.**<br>
 把舊遊戲原生移植到掌機與 Linux:反編譯、重編譯、Vulkan 渲染。
 
 I port and optimise classic games for **ARM handhelds with Mali GPUs** (R36S, RG DS Plus), plus Steam Deck and desktop Linux — reverse-engineered source, static recompilation, and a Vulkan backend where OpenGL ES is too slow.
