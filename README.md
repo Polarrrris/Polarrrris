@@ -21,23 +21,36 @@
 
 I port and optimise classic games for **ARM handhelds with Mali GPUs** (R36S, RG DS Plus), plus Steam Deck and desktop Linux — reverse-engineered source, static recompilation, and a Vulkan backend where OpenGL ES is too slow.
 
-> Typical result: GTA III on an R36S went from **~23 fps (GLES)** to a **locked 60 fps (Vulkan)**.
+> Typical result: GTA III gameplay on an R36S went from **~24 fps (OpenGL ES)** to **~60 fps (Vulkan)**.
 
 ## 🚀 Projects
 
+### GTA on librw + Vulkan
+
+One renderer, four games. [**librw-vulkan**](https://github.com/Polarrrris/librw-vulkan) is librw (the open RenderWare reimplementation) with a Vulkan backend, including paths for Mali GPUs and an optional PS2-style mode.
+
+| Game | Source | Handheld package | Highlights |
+|---|---|---|---|
+| 🗽 GTA III | [**re3-Vulkan**](https://github.com/Polarrrris/re3-Vulkan) | [re3-PortMaster](https://github.com/Polarrrris/re3-PortMaster/releases/latest) | 30 Hz game logic, interpolated up to the screen's refresh rate |
+| 🌴 Vice City | [**reVC-Vulkan**](https://github.com/Polarrrris/reVC-Vulkan) | [reVC-PortMaster](https://github.com/Polarrrris/reVC-PortMaster/releases/latest) | Same high-refresh mode, optional PS2 graphics, can run from the PS2 disc alone |
+| 🏙️ Liberty City Stories | [**reLCS**](https://github.com/Polarrrris/reLCS) | [reLCS-PortMaster](https://github.com/Polarrrris/reLCS-PortMaster/releases/latest) | reLCS-PS3 brought to Linux and handhelds with SDL2 |
+| 🌆 San Andreas | [**reSA**](https://github.com/Polarrrris/reSA) 🆕 | [reSA-PortMaster](https://github.com/Polarrrris/reSA-PortMaster/releases/latest) | sa_modern with its RenderWare replaced by librw; ~30 fps on an R36S |
+
+### Static recompilation & other ports
+
 | | Project | What it is |
 |---|---|---|
-| 🧱 | [**librw-vulkan**](https://github.com/Polarrrris/librw-vulkan) | RenderWare reimplementation with a Vulkan version of the GL3 platform |
-| 🌴 | [**reVC-Vulkan**](https://github.com/Polarrrris/reVC-Vulkan) | GTA Vice City (reVC) on Vulkan, optional 30 Hz gameplay + high-refresh presentation |
-| 🏙️ | [**reLCS**](https://github.com/Polarrrris/reLCS) | GTA Liberty City Stories, reverse-engineered, for Linux and handhelds |
-| 📦 | [**PortMaster**](https://github.com/Polarrrris/re3-PortMaster): [re3](https://github.com/Polarrrris/re3-PortMaster) · [reVC](https://github.com/Polarrrris/reVC-PortMaster) · [reLCS](https://github.com/Polarrrris/reLCS-PortMaster) | GTA III / Vice City / Liberty City Stories packages using librw-vulkan |
-| 🕹️ | [**ppsspp-recompiled**](https://github.com/Polarrrris/ppsspp-recompiled) · [ppsspp](https://github.com/Polarrrris/ppsspp) | Statically recompiled PSP games running on PPSSPP's Core/GPU |
-| 🎞️ | [**vcs-ppgpu**](https://github.com/Polarrrris/vcs-ppgpu) | GTA VCS (PSP) game code on PPSSPP's Core and GPU |
-| ⚙️ | [**PS2Recomp**](https://github.com/Polarrrris/PS2Recomp) | PlayStation 2 static recompiler & runtime for native PC ports |
-| 🦀 | [**pocket-native**](https://github.com/Polarrrris/pocket-native) | Fork with a Vulkan renderer for Mali handhelds |
-| 🛠️ | [**singbox-forge**](https://github.com/Polarrrris/singbox-forge) · [editor](https://github.com/Polarrrris/singbox-editor) | sing-box config tooling (TypeScript) |
+| 🕹️ | [**ppsspp-recompiled**](https://github.com/Polarrrris/ppsspp-recompiled) | Statically recompiled PSP games running inside PPSSPP, with a plugin per game |
+| 🎞️ | [**vcs-ppgpu**](https://github.com/Polarrrris/vcs-ppgpu) | GTA Vice City Stories: recompiled PSP game code on PPSSPP's Core and GPU |
+| 🦀 | [**pocket-native**](https://github.com/Polarrrris/pocket-native) | Unofficial fork of [whovian64/pocket-native](https://github.com/whovian64/pocket-native) (3DS games) with a Vulkan renderer for Mali handhelds |
+| ⚙️ | [PS2Recomp](https://github.com/ran-j/PS2Recomp) | Upstream contributor: [#489](https://github.com/ran-j/PS2Recomp/pull/489) |
 
-> All game ports are **bring your own game files** — no copyrighted assets are distributed.
+### Other
+
+🛠️ [singbox-forge](https://github.com/Polarrrris/singbox-forge) · [singbox-editor](https://github.com/Polarrrris/singbox-editor) — sing-box config tooling (TypeScript)
+
+> All game ports are **bring your own game files** — no copyrighted assets are distributed.<br>
+> They stand on the work of [re3 / reVC](https://github.com/nosro1/re3), [reLCS-PS3](https://github.com/stingziz0u/reLCS-PS3), [sa_modern](https://github.com/Almamu/sa_modern), [librw](https://github.com/aap/librw), [PSPRecomp](https://github.com/jessicanataliagta/PSPRecomp), [PPSSPP](https://github.com/hrydgard/ppsspp) and [PortMaster](https://portmaster.games).
 
 ## 🔧 Toolbox
 
