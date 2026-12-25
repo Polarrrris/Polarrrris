@@ -33,7 +33,7 @@ One renderer, four games. [**librw-vulkan**](https://github.com/Polarrrris/librw
 |---|---|---|---|
 | 🗽 GTA III | [**re3-Vulkan**](https://github.com/Polarrrris/re3-Vulkan) | [re3-PortMaster](https://github.com/Polarrrris/re3-PortMaster/releases/latest) | 30 Hz game logic, interpolated up to the screen's refresh rate |
 | 🌴 Vice City | [**reVC-Vulkan**](https://github.com/Polarrrris/reVC-Vulkan) | [reVC-PortMaster](https://github.com/Polarrrris/reVC-PortMaster/releases/latest) | Same high-refresh mode, optional PS2 graphics, can run from the PS2 disc alone |
-| 🏙️ Liberty City Stories | [**reLCS**](https://github.com/Polarrrris/reLCS) | [reLCS-PortMaster](https://github.com/Polarrrris/reLCS-PortMaster/releases/latest) | reLCS-PS3 brought to Linux and handhelds with SDL2 |
+| 🏙️ Liberty City Stories | [**reLCS**](https://github.com/Polarrrris/reLCS) | [reLCS-PortMaster](https://github.com/Polarrrris/reLCS-PortMaster/releases/latest) | Decompiled from the PS2 version, reads the disc's files without conversion; high-refresh mode ([older version](https://github.com/Polarrrris/reLCS-Legacy)) |
 | 🌆 San Andreas | [**reSA**](https://github.com/Polarrrris/reSA) 🆕 | [reSA-PortMaster](https://github.com/Polarrrris/reSA-PortMaster/releases/latest) | sa_modern with its RenderWare replaced by librw; ~30 fps on an R36S |
 
 ### Static recompilation & other ports
