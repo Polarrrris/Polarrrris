@@ -31,8 +31,8 @@ One renderer, five games. [**librw-vulkan**](https://github.com/Polarrrris/librw
 | 🗽 GTA III | [**re3-Vulkan**](https://github.com/Polarrrris/re3-Vulkan) | [re3-PortMaster](https://github.com/Polarrrris/re3-PortMaster/releases/latest) | 30 Hz game logic, interpolated up to the screen's refresh rate |
 | 🌴 Vice City | [**reVC-Vulkan**](https://github.com/Polarrrris/reVC-Vulkan) | [reVC-PortMaster](https://github.com/Polarrrris/reVC-PortMaster/releases/latest) | Same high-refresh mode, optional PS2 graphics, can run from the PS2 disc alone |
 | 🏙️ Liberty City Stories | [**reLCS**](https://github.com/Polarrrris/reLCS) | [reLCS-PortMaster](https://github.com/Polarrrris/reLCS-PortMaster/releases/latest) | Decompiled from the PS2 version, reads the disc's files without conversion; high-refresh mode ([older version](https://github.com/Polarrrris/reLCS-Legacy)) |
-| 🌊 Vice City Stories | [**reVCS**](https://github.com/Polarrrris/reVCS) 🆕 | [reVCS-PortMaster](https://github.com/Polarrrris/reVCS-PortMaster/releases/latest) | Decompiled from the PS2 version; test versions for Windows, Linux and the Steam Deck; high-refresh mode |
-| 🌆 San Andreas | [**reSA**](https://github.com/Polarrrris/reSA) 🆕 | [reSA-PortMaster](https://github.com/Polarrrris/reSA-PortMaster/releases/latest) | sa_modern with its RenderWare replaced by librw; ~30 fps on an R36S |
+| 🌊 Vice City Stories | [**reVCS**](https://github.com/Polarrrris/reVCS) | [reVCS-PortMaster](https://github.com/Polarrrris/reVCS-PortMaster/releases/latest) | Decompiled from the PS2 version; test versions for Windows, Linux and the Steam Deck; high-refresh mode |
+| 🌆 San Andreas | [**reSA**](https://github.com/Polarrrris/reSA) | [reSA-PortMaster](https://github.com/Polarrrris/reSA-PortMaster/releases/latest) | sa_modern with its RenderWare replaced by librw; ~30 fps on an R36S |
 
 ### Static recompilation & other ports
 
@@ -41,7 +41,6 @@ One renderer, five games. [**librw-vulkan**](https://github.com/Polarrrris/librw
 | 🕹️ | [**ppsspp-recompiled**](https://github.com/Polarrrris/ppsspp-recompiled) | Statically recompiled PSP games running inside PPSSPP, with a plugin per game |
 | 🎞️ | [**vcs-ppgpu**](https://github.com/Polarrrris/vcs-ppgpu) | GTA Vice City Stories: recompiled PSP game code on PPSSPP's Core and GPU |
 | 🦀 | [**pocket-native**](https://github.com/Polarrrris/pocket-native) | Unofficial fork of [whovian64/pocket-native](https://github.com/whovian64/pocket-native) (3DS games) with a Vulkan renderer for Mali handhelds |
-| ⚙️ | [PS2Recomp](https://github.com/ran-j/PS2Recomp) | Upstream contributor: [#489](https://github.com/ran-j/PS2Recomp/pull/489) |
 
 ### Other
 
