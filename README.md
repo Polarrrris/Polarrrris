@@ -10,6 +10,8 @@
 <img src="https://img.shields.io/badge/Linux-a6e3a1?style=for-the-badge&logo=linux&logoColor=11111b" />
 <img src="https://img.shields.io/badge/Windows-fab387?style=for-the-badge&logoColor=11111b" />
 
+▶ **[I Rebuilt Every PS2-Era GTA from Decompiled Code](https://www.youtube.com/watch?v=6JBprx7iXtk)** · [YouTube channel](https://www.youtube.com/channel/UCMYBTVG72i9_bZdXw0xABPg)
+
 </div>
 
 ---
